@@ -1,0 +1,8 @@
+# 1. Ignore everything in this directory
+*
+
+# 2. Add exceptions (negate the ignore)
+!.gitignore
+!migration_app.py
+!mule_analyzer.py
+!requirements.txt

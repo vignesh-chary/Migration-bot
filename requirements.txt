@@ -1,0 +1,5 @@
+python-dotenv
+google-genai
+pydantic
+streamlit
+azure-data-tables
